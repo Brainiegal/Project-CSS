@@ -1,0 +1,101 @@
+ body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: rgb(243, 241, 241);
+    min-height: 100vh;
+    padding: 15px;
+  }
+
+  form {
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+    background: rgb(235, 231, 231);
+    border-radius: 25px;
+    overflow: hidden;
+    border: 2px solid #fff;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  
+  input[type="search"] {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+    background: transparent;
+  }
+  
+  input[type="submit"] {
+    padding: 12px 24px;
+    background: #2121c7;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  input[type="submit"]:hover {
+    background: #7e5cda;
+  }
+  
+  .content-current-weather {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    margin-bottom: 40px;
+  }
+
+  .current-weather{
+    display:flex;
+  }
+  
+  .current-weather h1 {
+    font-size: 2.5rem;
+    color: #2d3436;
+    margin-bottom: 10px;
+  }
+  
+  .current-weather p {
+    color: #636e72;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  
+  .current-weather strong {
+    color: #f6afba;
+  }
+  
+  .current-weather > div:last-child {
+    font-size: 2.5rem;
+    color: #0a0a0a;
+    font-weight: bold;
+    margin-top: 50px;
+  }
+  
+ 
+  footer {
+    text-align: center;
+    padding: 10px;
+    color: rgb(23, 22, 22);
+    background: white;
+    border-radius: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  footer a {
+    color: #ecc23a;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+  
+  footer a:hover {
+    color: #fdcb6e;
+    text-decoration: underline;
+  }
